@@ -1,0 +1,92 @@
+
+body {
+    /* Ce vert (#dcfce7) est clair mais bien plus visible que le précédent */
+    background-color: #dcfce7; 
+    color: #1a3020;            /* Texte très foncé pour bien lire sur le vert */
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.8;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+/* 2. Titre principal */
+h1 {
+    color: #1a4731;            /* Vert forêt foncé */
+    text-align: center;
+    font-size: 2.5em;
+    margin-bottom: 50px;
+}
+
+/* 3. Les titres des fleurs */
+h2 {
+    color: #22543d;            /* Vert profond */
+    font-size: 1.8em;
+    border-bottom: 2px solid #86efac; /* Ligne verte plus marquée */
+    padding-bottom: 10px;
+    margin-top: 40px;
+}
+
+/* 4. Texte des paragraphes */
+p {
+    max-width: 800px;
+    margin: 20px auto;
+    font-size: 1.1em;
+}
+
+/* 5. Style des listes à puces */
+ul {
+    max-width: 750px;
+    margin: 15px auto;
+    color: #1a4731;
+    list-style-type: square;
+}
+
+/* 6. Les images */
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin: 30px auto;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.15);
+    border: 3px solid #ffffff; /* Petit cadre blanc pour faire ressortir l'image */
+}
+
+/* 7. Le lien */
+a {
+    display: inline-block;
+    color: #166534;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+a:hover {
+    color: #052e16;
+    text-decoration: underline;
+}
+
+/* 8. Alignement global */
+header, section, footer {
+    max-width: 800px;
+    margin: 0 auto;
+}
+video, iframe {
+    display: block;
+    margin: 30px auto;    /* Centre la vidéo */
+    border-radius: 15px;  /* Coins arrondis comme tes images */
+    border: 5px solid #ffffff; /* Cadre blanc pour le style */
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.2); /* Ombre portée */
+    max-width: 100%;      /* S'adapte aux écrans de téléphone */
+}
+.video-container {
+    display: flex;
+    justify-content: center; /* Centre la vidéo horizontalement */
+    margin: 40px auto;       /* Espace en haut et en bas */
+}
+
+iframe {
+    border-radius: 15px;     /* Coins arrondis aesthetic */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); /* Ombre douce */
+    max-width: 100%;         /* S'adapte si l'écran est petit */
+}
